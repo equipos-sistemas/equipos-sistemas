@@ -2,6 +2,6 @@
   "versionCode": 19,
   "versionName": "1.8.4",
   "apkUrl": "https://github.com/equipos-sistemas/equipos-sistemas/releases/download/v1.8.4/EquiposSistemas-1.8.4.apk",
-  "sha256": "cc03650d94776d5c19d99e7272ea9f2816a8d85e467edd21a796fba1fff9b984",
+  "sha256": "02c44a80cd8966d58d8f1c16f2d972ce84218a2e950f3f2d14b2242aac3836e4",
   "notes": "Nuevo tipo de equipo Impresor (marcas y modelos sugeridos) y actualizador integrado desde GitHub."
 }
