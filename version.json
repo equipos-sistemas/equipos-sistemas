@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "1.8.3",
-  "apkUrl": "https://github.com/equipos-sistemas/equipos-sistemas/releases/download/v1.8.3/EquiposSistemas-1.8.3.apk",
-  "sha256": "5010ecdf98c277076f324f1475d6b3f65f825b558d100228b0a78bc076e8d452",
-  "notes": ""
+  "versionCode": 19,
+  "versionName": "1.8.4",
+  "apkUrl": "https://github.com/equipos-sistemas/equipos-sistemas/releases/download/v1.8.4/EquiposSistemas-1.8.4.apk",
+  "sha256": "3ad4368152540c545f857fbe0187ec6c6124cd98e05d60d15d92d320c4af2b56",
+  "notes": "Actualizador integrado: ahora la app puede buscar y descargar versiones nuevas desde GitHub."
 }
