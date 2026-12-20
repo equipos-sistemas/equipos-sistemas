@@ -2,6 +2,6 @@
   "versionCode": 19,
   "versionName": "1.8.4",
   "apkUrl": "https://github.com/equipos-sistemas/equipos-sistemas/releases/download/v1.8.4/EquiposSistemas-1.8.4.apk",
-  "sha256": "3ad4368152540c545f857fbe0187ec6c6124cd98e05d60d15d92d320c4af2b56",
+  "sha256": "3ab0491287f605c6c199c2d21fdf499e108415e8ec596746f33f8b05d8942610",
   "notes": "Actualizador integrado: ahora la app puede buscar y descargar versiones nuevas desde GitHub."
 }
