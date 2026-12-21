@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.8.4",
-  "apkUrl": "https://github.com/equipos-sistemas/equipos-sistemas/releases/download/v1.8.4/EquiposSistemas-1.8.4.apk",
-  "sha256": "02c44a80cd8966d58d8f1c16f2d972ce84218a2e950f3f2d14b2242aac3836e4",
-  "notes": "Nuevo tipo de equipo Impresor (marcas y modelos sugeridos) y actualizador integrado desde GitHub."
+  "versionCode": 21,
+  "versionName": "1.8.6",
+  "apkUrl": "https://github.com/equipos-sistemas/equipos-sistemas/releases/download/v1.8.6/EquiposSistemas-1.8.6.apk",
+  "sha256": "50fbb2d76d85ea3422f835f028b42d9bb80cd310436d045e38f9c7d17669fa03",
+  "notes": "Cuerpo del correo sin direcciones, firma «Soporte Pos - Sistemas», destinatarios adicionales, nota en visitas técnicas y opción Borrar datos."
 }
